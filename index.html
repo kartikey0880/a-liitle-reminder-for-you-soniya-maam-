@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160b18">
+<title>A Little Reminder for Soniya ✨</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--rose:#ff527b;--pink:#ff9bb2;--cream:#fff1e8;--ink:#160b18}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 15% 15%,#4c1836 0,transparent 40%),radial-gradient(ellipse at 85% 70%,#302052 0,transparent 42%),linear-gradient(145deg,#100914,#1c0c1c 55%,#100914)}
+#stars,.petals,.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}
+.star{position:absolute;width:2px;height:2px;background:#ffe8b6;border-radius:50%;opacity:.65;animation:twinkle 3s infinite alternate}
+@keyframes twinkle{to{opacity:.12;transform:scale(2.8)}}
+.petal{position:absolute;top:-40px;font-size:18px;opacity:.65;animation:fall linear infinite;filter:drop-shadow(0 0 8px #ff7895)}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(620deg);opacity:.05}}
+.heart{position:absolute;bottom:-30px;color:#ff557d;animation:rise linear infinite;text-shadow:0 0 15px #ff315f}
+@keyframes rise{to{transform:translateY(-115vh) translateX(var(--sway)) rotate(25deg);opacity:0}}
+nav{position:relative;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:22px clamp(20px,6vw,80px);font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#e9bdc9}
+.brand{font-family:'Playfair Display',serif;font-size:19px;letter-spacing:1px;text-transform:none;color:#fff}
+.navtag{border:1px solid #ffffff30;padding:9px 14px;border-radius:30px}
+main{position:relative;z-index:2}
+.hero{min-height:88vh;display:grid;place-items:center;padding:30px 20px 80px;text-align:center;position:relative}
+.hero-inner{max-width:900px}
+.eyebrow{display:inline-block;border:1px solid #ffb0c455;border-radius:40px;padding:10px 16px;color:#ffd3dd;font-size:11px;letter-spacing:2.5px;text-transform:uppercase;background:#ffffff08}
+h1{font-family:'Playfair Display',serif;font-size:clamp(52px,9vw,112px);line-height:.98;font-weight:500;margin:28px 0 20px;letter-spacing:-3px}
+h1 span{background:linear-gradient(100deg,#fff0e8,#ff9eb6 48%,#ffd7a4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:590px;margin:0 auto;color:#e4cbd4;line-height:1.8;font-size:clamp(15px,2vw,18px)}
+.scroll{margin-top:42px;color:#dca7b8;font-size:11px;letter-spacing:3px;text-transform:uppercase}
+.scroll i{display:block;width:1px;height:45px;background:linear-gradient(#ff9bb2,transparent);margin:12px auto 0}
+.section{padding:90px 22px;max-width:1120px;margin:auto}
+.section-label{color:#ff9db6;text-transform:uppercase;letter-spacing:3px;font-size:11px;text-align:center}
+.section h2{font-family:'Playfair Display',serif;font-weight:500;text-align:center;font-size:clamp(34px,5vw,58px);margin:14px 0 18px}
+.section-intro{color:#d7bdc8;text-align:center;max-width:620px;line-height:1.8;margin:0 auto 42px}
+.memory-wrap{display:grid;grid-template-columns: minmax(260px, .9fr) 1.1fr;gap:clamp(28px,6vw,75px);align-items:center}
+.photo-shell{perspective:1000px;max-width:440px;margin:auto}
+.photo-card{position:relative;transform-style:preserve-3d;transition:transform .18s ease-out;border-radius:28px;padding:10px;background:linear-gradient(145deg,#ffc0ce,#8c3155 45%,#f3c78b);box-shadow:0 30px 90px #0009,0 0 55px #ff527b25}
+.photo-card:before{content:"";position:absolute;inset:3px;border:1px solid #fff8;border-radius:24px;pointer-events:none;z-index:1}
+.photo-card img{width:100%;display:block;aspect-ratio:4/4.3;object-fit:cover;border-radius:20px}
+.photo-caption{text-align:center;font-family:'Playfair Display',serif;font-size:22px;margin:17px 0 5px;color:#ffe1e7}
+.note{padding:clamp(25px,4vw,46px);border:1px solid #ffffff20;border-radius:28px;background:linear-gradient(145deg,#ffffff12,#ffffff04);box-shadow:0 20px 60px #0003;backdrop-filter:blur(12px)}
+.note .script{font-family:'Playfair Display',serif;font-size:clamp(25px,3.3vw,37px);line-height:1.35;color:#ffe4e9;margin:0 0 20px}
+.note p{color:#ddc8d0;line-height:1.95;font-size:15px}
+.signature{font-family:'Playfair Display',serif;font-style:italic;color:#ff9db6;font-size:24px;margin-top:24px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.care-card{padding:28px 24px;border:1px solid #ffffff1c;border-radius:22px;background:#ffffff08;min-height:210px;transition:transform .35s,border-color .35s,background .35s}
+.care-card:hover{transform:translateY(-8px);border-color:#ff9db677;background:#ffffff12}
+.care-icon{font-size:29px}.care-card h3{font-family:'Playfair Display',serif;font-size:23px;font-weight:500;margin:18px 0 10px}.care-card p{color:#d7c1ca;line-height:1.7;font-size:14px;margin:0}
+.quote{max-width:850px;margin:30px auto 0;text-align:center;padding:55px 25px;border-top:1px solid #ffffff20;border-bottom:1px solid #ffffff20}
+.quote p{font-family:'Playfair Display',serif;font-size:clamp(26px,4vw,43px);line-height:1.45;color:#ffe1e8;margin:0}
+.quote span{display:block;margin-top:20px;color:#e2a8b9;letter-spacing:2px;font-size:11px;text-transform:uppercase}
+.final{padding:100px 20px 120px;text-align:center}
+.final h2{font-family:'Playfair Display',serif;font-size:clamp(38px,6vw,70px);font-weight:500;margin:15px auto;max-width:800px}
+.final p{color:#dfc8d0;line-height:1.8;max-width:570px;margin:0 auto 28px}
+button{border:0;border-radius:40px;padding:15px 24px;background:linear-gradient(110deg,#ff527b,#d83f72);color:white;font:600 13px 'DM Sans';letter-spacing:.5px;box-shadow:0 12px 35px #ff527b45;cursor:pointer;transition:transform .25s,box-shadow .25s}
+button:hover{transform:translateY(-3px);box-shadow:0 16px 42px #ff527b70}
+#surprise{max-width:560px;margin:24px auto 0;line-height:1.9;color:#ffe0e8;min-height:30px}
+footer{text-align:center;color:#a98998;font-size:11px;letter-spacing:1px;padding:25px;border-top:1px solid #ffffff12}
+@media(max-width:760px){nav{padding:18px 20px}.memory-wrap{grid-template-columns:1fr}.photo-shell{width:min(100%,390px)}.cards{grid-template-columns:1fr}.section{padding:70px 22px}.hero{min-height:82vh}h1{letter-spacing:-1.5px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="stars"></div><div class="petals" id="petals"></div><div class="hearts" id="hearts"></div>
+<nav><div class="brand">a little something ♡</div><div class="navtag">made with care</div></nav>
+<main>
+<section class="hero">
+ <div class="hero-inner">
+  <div class="eyebrow">✦ a gentle reminder, just for you ✦</div>
+  <h1>For the woman<br>who <span>never gives up.</span></h1>
+  <p>Soniya, this little corner of the internet is here to remind you that even the strongest people deserve softness, care, and a moment to simply breathe.</p>
+  <div class="scroll">take a little pause<i></i></div>
+ </div>
+</section>
+<section class="section">
+ <div class="section-label">a note from my heart</div>
+ <h2>You deserve care, too.</h2>
+ <p class="section-intro">Not just on your best days. Especially on the days when everything feels like a lot.</p>
+ <div class="memory-wrap">
+  <div class="photo-shell"><div class="photo-card" id="photoCard"><img src="diksha-photo.jpeg" alt="Soniya smiling"><div class="photo-caption">A smile worth protecting ♡</div></div></div>
+  <div class="note">
+   <p class="script">Hey Soniya,</p>
+   <p>I know you work hard, carry responsibilities, keep showing up, and give your best even when you might be tired. I hope you never feel that you have to be strong every single moment.</p>
+   <p>Take breaks without feeling guilty. Celebrate the little wins. Eat on time, drink some water, get enough rest, and be as kind to yourself as you are while chasing your dreams.</p>
+   <p>You don't have to earn care by doing everything perfectly. You deserve it simply because you're you. And whenever the world gets a little too loud, I hope this reminds you that someone genuinely wishes to see you happy, peaceful, and smiling.</p>
+   <div class="signature">With warmth & care ♡</div>
+  </div>
+ </div>
+</section>
+<section class="section">
+ <div class="section-label">little things that matter</div>
+ <h2>A few reminders for you</h2>
+ <p class="section-intro">Because looking after yourself is important, too.</p>
+ <div class="cards">
+  <article class="care-card"><div class="care-icon">🌷</div><h3>Rest is productive</h3><p>You are allowed to slow down. A pause doesn't mean you're falling behind.</p></article>
+  <article class="care-card"><div class="care-icon">✨</div><h3>Be proud of you</h3><p>Don't overlook how far you've come just because there's still more you want to do.</p></article>
+  <article class="care-card"><div class="care-icon">💗</div><h3>Choose your peace</h3><p>Protect your energy, make room for joy, and don't be too hard on yourself.</p></article>
+ </div>
+ <div class="quote"><p>“You spend so much time making your dreams happen. I hope you make a little time to make yourself happy, too.”</p><span>— a small reminder for Soniya</span></div>
+</section>
+<section class="final">
+ <div class="section-label">one last thing</div>
+ <h2>You don't have to do it all today.</h2>
+ <p>One step at a time, one deep breath at a time. I’m cheering for you — not only for what you achieve, but for the person you are along the way.</p>
+ <button id="openNote">Open your little reminder ♡</button>
+ <div id="surprise" aria-live="polite"></div>
+</section>
+</main>
+<footer>MADE WITH A LITTLE EXTRA HEART · FOR SONIYA KASHYAP ♡</footer>
+<script>
+const stars=document.getElementById('stars');
+for(let i=0;i<85;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*4+'s';stars.appendChild(s)}
+const petals=document.getElementById('petals');
+for(let i=0;i<18;i++){const p=document.createElement('span');p.className='petal';p.textContent=['🌹','🌸','✿'][i%3];p.style.left=Math.random()*100+'%';p.style.animationDuration=(12+Math.random()*16)+'s';p.style.animationDelay=(-Math.random()*24)+'s';p.style.setProperty('--drift',(Math.random()*180-90)+'px');petals.appendChild(p)}
+const hearts=document.getElementById('hearts');
+for(let i=0;i<13;i++){const h=document.createElement('span');h.className='heart';h.textContent='♥';h.style.left=Math.random()*100+'%';h.style.fontSize=(10+Math.random()*17)+'px';h.style.animationDuration=(12+Math.random()*15)+'s';h.style.animationDelay=(-Math.random()*20)+'s';h.style.setProperty('--sway',(Math.random()*100-50)+'px');hearts.appendChild(h)}
+const card=document.getElementById('photoCard');
+if(window.matchMedia('(pointer:fine)').matches){card.addEventListener('mousemove',e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform=`rotateY(${x*10}deg) rotateX(${-y*10}deg) translateY(-3px)`});card.addEventListener('mouseleave',()=>card.style.transform='rotateY(0) rotateX(0)')}
+document.getElementById('openNote').addEventListener('click',()=>{document.getElementById('surprise').innerHTML='🌹 A reminder from me: you matter beyond your productivity. I hope today brings you a reason to smile, a little peace, and the care you so freely deserve. Keep shining, Soniya. 💗';for(let i=0;i<12;i++){const h=document.createElement('span');h.textContent='♥';h.style.cssText=`position:fixed;left:${Math.random()*100}vw;top:80vh;color:#ff6b91;font-size:${18+Math.random()*20}px;z-index:20;pointer-events:none;transition:transform 2s ease,opacity 2s`;document.body.appendChild(h);requestAnimationFrame(()=>{h.style.transform=`translateY(-${50+Math.random()*60}vh) rotate(${Math.random()*80-40}deg)`;h.style.opacity='0'});setTimeout(()=>h.remove(),2200)}});
+</script>
+</body></html>
